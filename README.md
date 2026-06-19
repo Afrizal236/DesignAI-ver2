@@ -449,17 +449,6 @@ Pastikan backend sudah berjalan di `http://localhost:8000` sebelum menjalankan f
 - **Environment Variables** — Semua secret tidak di-commit ke repository (gunakan `.env.local`)
 
 ---
-
-## 📄 Lisensi
-
-Proyek ini dikembangkan untuk keperluan akademik dan penelitian.
-
----
-
-## 👨‍💻 Developer
-
-**Sandyka** — [@sandyka316](https://github.com/sandyka316)
-
 ---
 
 <div align="center">
